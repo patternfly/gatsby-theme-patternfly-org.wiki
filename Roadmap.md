@@ -12,7 +12,8 @@ Have www.patternfly.org use this repo (gatsby-theme-patternfly-org) for shared s
 - Setup React site nav
 - Small other bugs that will occur
 
-### Step 3: patternfly-org feature parity (ETA: never)
+### Step 3: patternfly-org (ETA: never)
+#### Feature parity
 - .5 day: Setup to pull both -next and -react submodules
 - .25 day: pretty core HTML
 - .5 day: add design pages
@@ -21,5 +22,6 @@ Have www.patternfly.org use this repo (gatsby-theme-patternfly-org) for shared s
 - 1 day: fullscreen thumbnail previews
 - .5 day: Release notes Table of Contents
 - 3 days: Styles
+#### Extra features
 - ? 2 days: write a proper aXe tool to work across all repos
 - ? 4 days: version switcher, proper CI and release management, hiding sections of site

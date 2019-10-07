@@ -9,6 +9,8 @@ Have www.patternfly.org use this repo (gatsby-theme-patternfly-org) for shared s
 - Small refactors need to be made to patternfly-react since it already uses Markdown
   - `## Example title` -> `js title=Example-title`
   - Support JS example rendering
+- Setup React site nav
+- Small other bugs that will occur
 
 ### Step 3: patternfly-org feature parity (ETA: never)
 - .5 day: Setup to pull both -next and -react submodules
@@ -17,5 +19,7 @@ Have www.patternfly.org use this repo (gatsby-theme-patternfly-org) for shared s
 - 1 day: Global search
 - 1 day: context switcher + design markdown snippets
 - 1 day: fullscreen thumbnail previews
+- .5 day: Release notes Table of Contents
 - 3 days: Styles
 - ? 2 days: write a proper aXe tool to work across all repos
+- ? 4 days: version switcher

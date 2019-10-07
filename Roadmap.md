@@ -13,7 +13,7 @@ Have www.patternfly.org use this repo (gatsby-theme-patternfly-org) for shared s
 - (Slightly) refactor example CSS
 - Small other bugs that will occur
 
-### Step 3: patternfly-org (ETA: never)
+### Step 3: patternfly-org (ETA: 7.25)
 #### Feature parity
 - .5 day: Setup to pull both -next and -react submodules
 - .25 day: pretty core HTML

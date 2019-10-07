@@ -20,8 +20,8 @@ Have www.patternfly.org use this repo (gatsby-theme-patternfly-org) for shared s
 - 1 day: Global search
 - 1 day: context switcher + design markdown snippets
 - 1 day: fullscreen thumbnail previews
-- .5 day: Release notes Table of Contents
 - 3 days: Styles
 #### Extra features
-- ? 2 days: write a proper aXe tool to work across all repos
-- ? 4 days: version switcher, proper CI and release management, hiding sections of site
+- .5 day: Release notes Table of Contents
+- 2 days: write a proper aXe tool to work across all repos
+- 4 days: version switcher, proper CI and release management, hiding sections of site

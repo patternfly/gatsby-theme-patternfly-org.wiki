@@ -22,4 +22,4 @@ Have www.patternfly.org use this repo (gatsby-theme-patternfly-org) for shared s
 - .5 day: Release notes Table of Contents
 - 3 days: Styles
 - ? 2 days: write a proper aXe tool to work across all repos
-- ? 4 days: version switcher + proper CI and release management
+- ? 4 days: version switcher, proper CI and release management, hiding sections of site

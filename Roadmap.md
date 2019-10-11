@@ -2,14 +2,16 @@
 Have www.patternfly.org use this repo (gatsby-theme-patternfly-org) for shared site configuration, features, and parity between all of PatternFly's consumer documentation.
 
 ### Step 1: patternfly-next
-- As of 2019/10/07, there's [a PR up to add gatsby-theme-patternfly-org to patternfly-next.](https://github.com/patternfly/patternfly-next/pull/2242)
-  - Completely changes docs from `index.js` files to `Component.md` markdown files.
+- [x]  ~As of 2019/10/07, there's [a PR up to add gatsby-theme-patternfly-org to patternfly-next.](https://github.com/patternfly/patternfly-next/pull/2242)~ Merged.
+  - [x] Completely changes docs from `index.js` files to `Component.md` markdown files.
+- [x] Fix hot-reloading workspace
+- Misc styles https://github.com/patternfly/patternfly-next/issues/2343
 
 ### Step 2: patternfly-react (ETA: 2 days)
-- Small refactors need to be made to patternfly-react since it already uses Markdown
-  - `## Example title` -> `js title=Example-title`
-  - Support JS example rendering
-- Setup React site nav
+- X Small refactors need to be made to patternfly-react since it already uses Markdown
+  - X `## Example title` -> `js title=Example-title`
+  - X Support JS example rendering
+- X Setup React site nav
 - (Slightly) refactor example CSS
 - Small other bugs that will occur
 
